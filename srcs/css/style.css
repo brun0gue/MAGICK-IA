@@ -1,0 +1,167 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    height: 100vh;
+    background-color: darkgray;
+}
+
+.header {
+    background-color: #0E0027;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin-bottom: 60px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container .products {
+    color: #6528D3;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 32px;
+    line-height: 32px;
+    letter-spacing: 2px;
+}
+
+.container .filter {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+
+}
+
+.container .cards-categories, .container .card-price {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+}
+
+.container label {
+    letter-spacing: 2px;
+    font-weight: 500;
+    color: #6528D3;
+}
+
+.container .cards-categories select, .container .card-price input {
+    padding: 16px 13px;
+    border-radius: 2px;
+    border: 2px solid #6528D3;
+    background-color: #F2EEFA;
+    color: #130234;
+    height: 52px;
+}
+
+.container select:focus, .container input:focus,
+.container select:focus-visible,
+.container input:focus-visible {
+    outline: none;
+}
+
+.container select .categorie {
+    appearance: none;
+    background: url("../images/seta-para-baixo.png") 97% center no-repeat;
+}
+
+.container .filter .btn-filter {
+    border: none;
+    background-color:#6528D3;
+    padding: 16px 32px;
+    color: #EDEDED;
+    font-weight: 500;
+    align-self: end;
+    width: 177px;
+    height: 52px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.3s ease-in-out;
+}
+
+
+.container .filter .btn-filter:hover {
+    background-color: #33008f;
+    scale: 1.01;
+}
+
+.container .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    margin-top: 32px;
+}
+
+.container .cards .card {
+    max-width: 365px;
+    background-color: #EDEDED;
+    color: #0E0027;
+    border-radius: 20px;
+    box-shadow: 0 6px 12px rgb(0, 0, 0, 0.8);
+}
+
+.container .card img {
+    width: 100%;
+    padding: 20px;
+}
+
+.container .card .info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.container .card .info .name-character{
+    font-size: 24px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.container .card .info .categorie {
+    color: #7e7e7e;
+    font-weight: 700;
+}
+
+.container .card .info .price {
+    font-size: 24px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #4d8e5c;
+}
+
+.container .card .info .btn-buy {
+    color: #ededed;
+    background-color: #6528D3;
+    padding: 16px;
+    border-radius: 4px;
+    letter-spacing: 2px;
+    transition: 0.3s ease-in-out;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.container .card .info .btn-buy:hover {
+    background-color: #33008f;
+}
+
+.footer {
+    display: flex;
+    background: #6528D3;
+    justify-content: center;
+    color: #ededed;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+.hide {
+    display: none;
+}
+
+.show {
+    display: block;
+}

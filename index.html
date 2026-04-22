@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magick IA</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Roboto:ital,wght@0,100..
+	900;1,100..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./srcs/css/reset.css">
+	<link rel="stylesheet" href="./srcs/css/style.css">
+	<link rel="stylesheet" href="./srcs/css/responsive.css">
+  </head>
+  <body>
+    <header class="header">
+      <img src="./srcs/images/logo.png" alt="Logo MagickIA"/>
+    </header>
+    <main class="container">
+      <h1 class="products">Products</h1>
+      <div class="filter">
+        <div class="cards-categories">
+          <label for="categorie">Categorie</label>
+          <select id="categorie" class="categorie">
+            <option value="">Select a card</option>
+            <option value="comun">Comun</option>
+            <option value="rare">Rare</option>
+            <option value="epic">Epic</option>
+          </select>
+        </div>
+        <div class="card-price">
+          <label for="price">Max price (R$)</label>
+          <input type="text" placeholder="Ex: 100" id="price" class="price" />
+        </div>
+        <button class="btn-filter">Apply filters</button>
+      </div>
+      <ul class="cards">
+        <li class="card hide" data-categorie="epic" data-price="3000">
+          <img src="./srcs/images/carta-arkanon.png" alt="card arkanon" />
+          <div class="info">
+            <h2 class="name-character">Arkanon</h2>
+            <span class="categorie">categorie: epic</span>
+            <span class="price">R$ 3,000.00</span>
+            <button class="btn-buy">Buy</button>
+          </div>
+        </li>
+        <li class="card" data-categorie="epic" data-price="4000">
+          <img src="./srcs/images/carta-lymara.png" alt="card Lymara" />
+          <div class="info">
+            <h2 class="name-character">Lymara</h2>
+            <span class="categorie">categorie: epic</span>
+            <span class="price">R$ 4000,00</span>
+            <button class="btn-buy">buy</button>
+          </div>
+        </li>
+        <li class="card" data-categorie="comun" data-price="800">
+          <img src="./srcs/images/carta-kaelthar.png" alt="card Kaelthar"/>
+          <div class="info">
+            <h2 class="name-character">Kaelthar</h2>
+            <span class="categorie">categorie: comun</span>
+            <span class="price">R$ 800,00</span>
+            <button class="btn-buy">buy</button>
+          </div>
+        </li>
+        <li class="card" data-categorie="rare" data-price="1500">
+          <img src="./srcs/images/carta-maldrik.png" alt="card Maldrik" />
+          <div class="info">
+            <h2 class="name-character">Maldrik</h2>
+            <span class="categorie">categorie: rare</span>
+            <span class="price">R$ 1500,00</span>
+            <button class="btn-buy">buy</button>
+          </div>
+        </li>
+        <li class="card" data-categorie="comun" data-price="600">
+          <img src="./srcs/images/carta-drahven.png" alt="card Drahven" />
+          <div class="info">
+            <h2 class="name-character">Drahven</h2>
+            <span class="categorie">categorie: comun</span>
+            <span class="price">R$ 600,00</span>
+            <button class="btn-buy">buy</button>
+          </div>
+        </li>
+        <li class="card" data-categorie="comun" data-price="400">
+          <img src="./srcs/images/carta-nyxsombra.png" alt="card Nyxsombra" />
+          <div class="info">
+            <h2 class="name-character">Nyxsombra</h2>
+            <span class="categorie">categorie: comun</span>
+            <span class="price">R$ 400,00</span>
+            <button class="btn-buy">buy</button>
+          </div>
+        </li>
+      </ul>
+    </main>
+    <footer class="footer">@2025 -- All rights reserved.</footer>
+  <script src="./srcs/js/script.js">
+  </script>
+  </body>
+</html>
